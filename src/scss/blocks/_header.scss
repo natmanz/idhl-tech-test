@@ -1,0 +1,23 @@
+.header {
+    position: relative;
+    z-index: 10;
+    background: $color-grey; // mobile header color
+    padding: 60px 30px 30px;
+  
+    @media (min-width: 769px) {
+      background: transparent; // blends into gradient on desktop
+      padding: 40px;
+    }
+
+    &__image {
+
+        &--cart {
+            position: absolute;
+            right: 30px;
+
+            @media (min-width: 769px) {
+                right: 50px;
+            }
+        }
+    }
+}

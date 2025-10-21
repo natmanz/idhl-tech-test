@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IDHL Tech Test</title>
+  <link rel="stylesheet" href="css/main.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <!-- I would prefer to break this file down into reusable templates  -->
+  <!-- Header template  -->
+  <header class="header">
+    <img src="images/svg/logo.svg" class="header__image--logo" alt="BORK logo"/>
+    <img src="images/svg/cart.svg" class="header__image--cart header__cart" alt="cart icon" aria-label="Open shopping cart"/>
+  </header>
+
+  <main class="main">
+    <!-- Hero template  -->
+    <section class="hero">
+      <h1 class="hero__title">
+        Ornare Vulputate Elit
+      </h1>
+      <div class="hero__text">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in.
+      </div>
+    </section>
+
+    <!-- Product template  -->
+    <section class="product">
+      <img class="product__image" src="images/product/product_image_001.png" alt="product_image_001 image"/>
+      <h2 class="product__title">Natures Menu Dog Food Can Chicken</h2>
+      <span class="product__price">£22.81</span>
+      <button class="product__button button add-to-bag">Add to bag</button>
+    </section>
+
+
+    <!-- Cart template  -->
+    <div class="cart">
+      <div class="cart__header">
+        <h3 class="cart__header--title">Your Bag</h3>
+        <button class="cart__close">
+          <img src="images/svg/close.svg" class="header__image--close" alt="close icon" aria-label="Close shopping cart"/>
+        </button>
+      </div>
+
+      <div class="cart__items">
+        <!-- Cart item template  -->
+        <div class="cart__item" id="cart-item-001">
+          <img class="cart__item--image" src="images/product/product_image_001.png" alt="product_image_001 image"/>
+          <div class="cart__item--details">
+            <h2 class="cart__item--title">Natures Menu Dog Food Can Chicken</h2>
+            <span class="cart__item--price">£22.81</span>
+            <span class="cart__item--remove" aria-label="Remove item from cart">REMOVE X</span>
+          </div>
+        </div>
+        <!-- DUPLICATED ITEMS CAN BE UNCOMMENTED TO VIEW SCROLLABILITY -->
+        <!-- <div class="cart__item" id="cart-item-002">
+          <img class="cart__item--image" src="images/product/product_image_001.png" alt="product_image_001 image"/>
+          <div class="cart__item--details">
+            <h2 class="cart__item--title">Natures Menu Dog Food Can Chicken</h2>
+            <span class="cart__item--price">£22.81</span>
+            <span class="cart__item--remove" aria-label="Remove item from cart">REMOVE X</span>
+          </div>
+        </div>
+        <div class="cart__item" id="cart-item-003">
+          <img class="cart__item--image" src="images/product/product_image_001.png" alt="product_image_001 image"/>
+          <div class="cart__item--details">
+            <h2 class="cart__item--title">Natures Menu Dog Food Can Chicken</h2>
+            <span class="cart__item--price">£22.81</span>
+            <span class="cart__item--remove" aria-label="Remove item from cart">REMOVE X</span>
+          </div>
+        </div>
+        <div class="cart__item" id="cart-item-004">
+          <img class="cart__item--image" src="images/product/product_image_001.png" alt="product_image_001 image"/>
+          <div class="cart__item--details">
+            <h2 class="cart__item--title">Natures Menu Dog Food Can Chicken</h2>
+            <span class="cart__item--price">£22.81</span>
+            <span class="cart__item--remove" aria-label="Remove item from cart">REMOVE X</span>
+          </div>
+        </div>
+        
+        <div class="cart__item" id="cart-item-005">
+          <img class="cart__item--image" src="images/product/product_image_001.png" alt="product_image_001 image"/>
+          <div class="cart__item--details">
+            <h2 class="cart__item--title">Natures Menu Dog Food Can Chicken</h2>
+            <span class="cart__item--price">£22.81</span>
+            <span class="cart__item--remove" aria-label="Remove item from cart">REMOVE X</span>
+          </div>
+        </div> -->
+      </div>
+
+      <div class="cart__summary">
+        <div class="cart__subtotal">
+          Subtotal: <span class="cart__subtotal--price">£22.81</span>
+        </div>
+        <button class="cart__checkout button">
+          PROCEED TO CHECKOUT
+        </button>
+        <span class="cart__continue-shopping" aria-label="Close shopping cart">
+          CONTINUE SHOPPING
+        </span>
+      </div>
+
+    </div>
+
+    <div class="overlay"></div>
+    <div id="cart-loader" class="cart__loader hidden">
+      <div class="spinner"></div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

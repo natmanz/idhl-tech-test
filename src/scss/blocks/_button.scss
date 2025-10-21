@@ -1,0 +1,28 @@
+.button {
+    display: inline-block;
+    font-family: $font-secondary;
+    font-weight: 400;
+    text-transform: uppercase;
+    border-radius: 999px;
+    cursor: pointer;
+    text-align: center;
+    padding: 15px 30px;
+  
+    &--primary {
+      background-color: $color-primary;
+      color: $color-white;
+      border: none;
+      transition: background 0.2s;
+  
+      &:hover {
+        background-color: darken($color-primary, 10%);
+      }
+    }
+  
+    &--secondary {
+      background: transparent;
+      color: $color-black;
+      border: none;
+      text-decoration: underline;
+    }
+  }
