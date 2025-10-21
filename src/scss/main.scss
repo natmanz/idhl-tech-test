@@ -1,13 +1,12 @@
-
-@import 'global/variables';
+@use 'global' as *;
 
 //Blocks
-@import 'blocks/header';
-@import 'blocks/hero';
-@import 'blocks/product';
-@import 'blocks/cart';
-@import 'blocks/overlay';
-@import 'blocks/button';
+@use 'blocks/button';
+@use 'blocks/header';
+@use 'blocks/hero';
+@use 'blocks/product';
+@use 'blocks/cart';
+@use 'blocks/overlay';
 
 body {
     margin: 0;

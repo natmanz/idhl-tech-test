@@ -1,3 +1,5 @@
+@use '../global' as *;
+
 .button {
     display: inline-block;
     font-family: $font-secondary;
@@ -9,20 +11,7 @@
     padding: 15px 30px;
   
     &--primary {
-      background-color: $color-primary;
-      color: $color-white;
-      border: none;
-      transition: background 0.2s;
-  
-      &:hover {
-        background-color: darken($color-primary, 10%);
-      }
+      @include button-primary;
     }
-  
-    &--secondary {
-      background: transparent;
-      color: $color-black;
-      border: none;
-      text-decoration: underline;
-    }
+
   }

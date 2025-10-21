@@ -1,0 +1,12 @@
+@use 'variables' as *;
+
+@mixin button-primary {
+    background-color: $color-primary;
+    color: $color-white;
+    border: none;
+    transition: background 0.2s;
+
+    &:hover {
+    background-color: $color-primary-darker;
+    }
+  }
